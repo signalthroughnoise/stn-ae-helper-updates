@@ -1,1 +1,1 @@
-{"version": "2.1.5", "notes": "Voice Over: works on smaller ElevenLabs plans (falls back to 24 kHz WAV, then MP3, when 44.1 kHz is not allowed); Voice Over messages now show in the Audio page log."}
+{"version": "2.2.0", "notes": "New Conform page: collect camera originals for a proxy cut (name + timecode matching, Sony-aware), copy them to a destination such as LucidLink, and link them back as high-res."}
