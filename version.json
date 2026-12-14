@@ -1,1 +1,1 @@
-{"version": "2.2.1", "notes": "Slate: works with other agencies' slates \u2014 the rows follow the fields the slate in the sequence actually has (e.g. PRODUCT and INFO), with their on/off switches; INFO gets a multi-line box."}
+{"version": "2.2.2", "notes": "Slate: \"Rename sequence to Title\" button renames the open sequence to the TITLE field."}
