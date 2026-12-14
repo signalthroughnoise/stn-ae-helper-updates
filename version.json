@@ -1,1 +1,1 @@
-{"version": "2.2.2", "notes": "Slate: \"Rename sequence to Title\" button renames the open sequence to the TITLE field."}
+{"version": "2.2.3", "notes": "Slate Mapper: search box + tall list instead of the dropdown, automatic match of the open sequence (by title or AD-ID) with one-click Load, remembers the last imported sheet, and sits above the Slate Reader."}
