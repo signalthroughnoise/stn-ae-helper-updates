@@ -1,1 +1,1 @@
-{"version": "2.2.4", "notes": "Slate page: Build versions from sheet — duplicates each LNR Hero sequence into its versions from the imported slate sheet, names each copy to its TITLE, fills its slate from the sheet and files it in 08_Versions/<type>. Pick which version types to build, preview first; existing sequences are skipped."}
+{"version": "2.2.5", "notes": "Removed the Build versions from sheet button from the Slate page (versioning will get its own tab later). Everything else unchanged from 2.2.3."}
