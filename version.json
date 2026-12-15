@@ -1,1 +1,1 @@
-{"version": "2.2.3", "notes": "Slate Mapper: search box + tall list instead of the dropdown, automatic match of the open sequence (by title or AD-ID) with one-click Load, remembers the last imported sheet, and sits above the Slate Reader."}
+{"version": "2.2.4", "notes": "Slate page: Build versions from sheet — duplicates each LNR Hero sequence into its versions from the imported slate sheet, names each copy to its TITLE, fills its slate from the sheet and files it in 08_Versions/<type>. Pick which version types to build, preview first; existing sequences are skipped."}
